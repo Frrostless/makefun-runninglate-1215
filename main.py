@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: already there, defeated by the last twenty minutes.
-ENTRY = "I reached the parking lot at 8:40 and spent twenty minutes in the car becoming a person who could walk in, then walked in as the other one."
+ENTRY = "My mom called to ask if I was eating, and the answer required a 20-minute audit of my entire life since March, including the haircut."
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
